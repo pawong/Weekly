@@ -37,7 +37,7 @@ Add the week number to the MacOS menubar
 
 **Do you like it?**  Support the project by starring the repository or [tweet] about it.
 
-Thanks for looking! If you find it useful [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/pawong) or don't. ```¯\_(ツ)_/¯```
+Thanks for looking! If you find it useful <a href="https://www.buymeacoffee.com/pwong"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="37"></a> or don't. ```¯\_(ツ)_/¯```
 
 **Weekly** © 2020, Paul Wong. Released under the [MIT License](LICENSE).
 
